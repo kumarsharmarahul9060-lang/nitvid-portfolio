@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rahul Sharma | NITVID Enterprises Ã¢â‚¬â€ Mobile App & Web Developer</title>
+  <title>Rahul Sharma | NITVID Enterprises — Mobile App &amp; Web Developer</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: #060D1F; color: #F8FAFC; line-height: 1.6; }
@@ -15,6 +15,7 @@
     .brand-logo { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; border: 1px solid rgba(56, 189, 248, 0.4); background: #0F172A; }
     .btn-primary { background: linear-gradient(90deg, #10B981, #14B8A6); color: #041311; font-weight: 800; padding: 11px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 8px; border: none; cursor: pointer; font-size: 14px; }
     .btn-secondary { background: #1E293B; color: #E2E8F0; font-weight: 700; padding: 11px 18px; border-radius: 12px; border: 1px solid rgba(56, 189, 248, 0.25); display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }
+    .btn-store { background: linear-gradient(90deg, #F59E0B, #F97316); color: #0F172A; font-weight: 800; padding: 11px 18px; border-radius: 12px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }
     .hero { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 36px; align-items: center; padding: 52px 0; }
     @media (max-width: 820px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero-btns, .stats { justify-content: center; } }
     .badge { display: inline-block; padding: 6px 14px; border-radius: 99px; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.35); color: #6EE7B7; font-size: 12px; font-weight: 700; margin-bottom: 14px; }
@@ -38,9 +39,10 @@
     .tag-live { background: rgba(16, 185, 129, 0.2); color: #6EE7B7; }
     .card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
     .card p { font-size: 13.5px; color: #94A3B8; margin-bottom: 18px; }
-    .card-actions { display: flex; gap: 10px; border-top: 1px solid #1E293B; padding-top: 14px; }
+    .card-actions { display: flex; gap: 10px; border-top: 1px solid #1E293B; padding-top: 14px; flex-wrap: wrap; }
     .btn-demo { flex: 1; background: #0284C7; color: #fff; font-weight: 700; font-size: 13px; padding: 10px; border-radius: 10px; border: none; cursor: pointer; text-align: center; }
-    .btn-outline { padding: 10px 14px; border-radius: 10px; background: #1E293B; color: #CBD5E1; font-size: 12px; font-weight: 700; }
+    .btn-buy { flex: 1; background: linear-gradient(90deg, #F59E0B, #F97316); color: #0F172A; font-weight: 800; font-size: 13px; padding: 10px; border-radius: 10px; border: none; cursor: pointer; text-align: center; }
+    .btn-outline { padding: 10px 14px; border-radius: 10px; background: #1E293B; color: #CBD5E1; font-size: 12px; font-weight: 700; text-align: center; }
     .contact-box { background: #0F172A; border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 26px; padding: 28px; max-width: 760px; margin: 0 auto; }
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
     @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
@@ -62,7 +64,10 @@
           <div style="font-size:11px;color:#38BDF8;font-weight:700;">Enterprises</div>
         </div>
       </a>
-      <a href="#contact" class="btn-primary">&#128640; Hire Me for Your App / Website</a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="https://gumroad.com" target="_blank" class="btn-store">&#128722; Source Code Store</a>
+        <a href="#contact" class="btn-primary">&#128640; Hire Me</a>
+      </div>
     </div>
   </header>
 
@@ -74,7 +79,8 @@
         <p>I build high-converting <strong>Android Apps (Flutter)</strong>, <strong>Business Websites</strong>, and <strong>Subscription-Ready Digital Products</strong> for Google Play Store. Turn your business idea into a real app or website fast.</p>
         <div class="hero-btns">
           <a href="#contact" class="btn-primary">&#128640; Hire Me for Your App / Website</a>
-          <a href="whatsapp://send?phone=919693059996&text=Hi%20Rahul%2C%20I%20want%20to%20build%20an%20App%20or%20Website." target="_blank" class="btn-secondary">&#128172; WhatsApp Direct</a>
+          <a href="https://gumroad.com" target="_blank" class="btn-store">&#128722; Buy Flutter Source Codes</a>
+          <a href="https://wa.me." target="_blank" class="btn-secondary">&#128172; WhatsApp Direct</a>
         </div>
         <div class="stats">
           <div class="stat-box"><div class="stat-num">6+</div><div class="stat-lbl">Play Store Apps</div></div>
@@ -92,14 +98,15 @@
         <div style="color:#94A3B8;font-size:12.5px;margin-top:6px;">NITVID Enterprises &bull; India</div>
         <div style="margin-top:18px;padding-top:16px;border-top:1px solid #1E293B;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
           <a href="mailto:rahul.kumarsharma6966@gmail.com" class="btn-outline">&#9993; Email Me</a>
-          <a href="whatsapp://send?phone=919693059996&text=Hi%20Rahul%2C%20I%20want%20to%20build%20an%20App%20or%20Website." target="_blank" class="btn-outline" style="color:#6EE7B7;">&#128222; +91 9693059996</a>
+          <a href="https://linkedin.com" target="_blank" class="btn-outline" style="color:#38BDF8;">&#128188; LinkedIn</a>
+          <a href="https://wa.me." target="_blank" class="btn-outline" style="color:#6EE7B7;">&#128222; +91 9693059996</a>
         </div>
       </div>
     </section>
     <section id="apps" class="section">
       <div style="color:#34D399;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px;">Live Portfolio &amp; Demos</div>
       <h2 class="sec-title">My Google Play Store Apps</h2>
-      <p style="color:#94A3B8;font-size:14px;">Watch live screen-recording demos of my apps or download directly from Google Play Store.</p>
+      <p style="color:#94A3B8;font-size:14px;">Watch live screen-recording demos, buy complete Flutter source codes, or hire me to build your own app.</p>
 
       <div class="grid-3">
         <div class="card">
@@ -116,12 +123,13 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag">AI Security &bull; Play Review</span><span style="font-size:24px;">&#128737;</span></div>
+            <div class="card-top"><span class="tag">AI Security &bull; Source Code Available</span><span style="font-size:24px;">&#128737;</span></div>
             <h3>CallKavachAI</h3>
             <p>AI Scam Link &amp; SMS Scanner, Fraud Number &amp; UPI Checker, and one-tap 1930 Cyber Helpline SOS shield in Hindi &amp; English.</p>
           </div>
           <div class="card-actions">
-            <button onclick="openVideo('CallKavachAI Ã¢â‚¬â€ App Demo', 'videos/callkavachai.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
+            <button onclick="openVideo('CallKavachAI — App Demo', 'videos/callkavachai.mp4')" class="btn-demo">&#9654; Demo</button>
+            <a href="https://gumroad.com" target="_blank" class="btn-buy">&#128722; Buy Code</a>
             <a href="#contact" class="btn-outline">Order App</a>
           </div>
         </div>
@@ -133,7 +141,7 @@
             <p>Smart route planning, live fare estimator, and local transit companion app with VIP subscription &amp; offline support.</p>
           </div>
           <div class="card-actions">
-            <button onclick="openVideo('ApnaRoute Ã¢â‚¬â€ App Demo', 'videos/apnaroute.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
+            <button onclick="openVideo('ApnaRoute — App Demo', 'videos/apnaroute.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
             <a href="#contact" class="btn-outline">Order App</a>
           </div>
         </div>
@@ -145,19 +153,20 @@
             <p>Interactive moral stories, good manners learning, and creative drawing canvas designed safely for young children.</p>
           </div>
           <div class="card-actions">
-            <button onclick="openVideo('ArtManners Kids Ã¢â‚¬â€ App Demo', 'videos/artmanners.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
+            <button onclick="openVideo('ArtManners Kids — App Demo', 'videos/artmanners.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
             <a href="#contact" class="btn-outline">Order App</a>
           </div>
         </div>
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag">Smart Education</span><span style="font-size:24px;">&#127891;</span></div>
+            <div class="card-top"><span class="tag">Smart Education &bull; Source Code Available</span><span style="font-size:24px;">&#127891;</span></div>
             <h3>Magic Class Pro</h3>
             <p>Complete digital classroom, study material organizer, and interactive learning suite for students &amp; teachers.</p>
           </div>
           <div class="card-actions">
-            <button onclick="openVideo('Magic Class Pro Ã¢â‚¬â€ App Demo', 'videos/magicclasspro.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
+            <button onclick="openVideo('Magic Class Pro — App Demo', 'videos/magicclasspro.mp4')" class="btn-demo">&#9654; Demo</button>
+            <a href="https://gumroad.com" target="_blank" class="btn-buy">&#128722; Buy Code</a>
             <a href="#contact" class="btn-outline">Order App</a>
           </div>
         </div>
@@ -169,7 +178,7 @@
             <p>Easy spoken Hindi &amp; vocabulary builder crafted for global learners and travelers with step-by-step lessons.</p>
           </div>
           <div class="card-actions">
-            <button onclick="openVideo('Learn Hindi Global Ã¢â‚¬â€ App Demo', 'videos/learnhindiglobal.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
+            <button onclick="openVideo('Learn Hindi Global — App Demo', 'videos/learnhindiglobal.mp4')" class="btn-demo">&#9654; Watch Demo Video</button>
             <a href="#contact" class="btn-outline">Order App</a>
           </div>
         </div>
@@ -182,7 +191,7 @@
       <div class="grid-3">
         <div class="card"><div><div style="font-size:28px;margin-bottom:10px;">&#128241;</div><h3>Custom Android Apps</h3><p>Fast, modern Flutter apps for shops, startups, coaching institutes, and service businesses.</p></div></div>
         <div class="card"><div><div style="font-size:28px;margin-bottom:10px;">&#127760;</div><h3>Business &amp; Portfolio Websites</h3><p>Mobile-friendly, fast websites that bring new customers directly to your WhatsApp &amp; Email.</p></div></div>
-        <div class="card"><div><div style="font-size:28px;margin-bottom:10px;">&#128640;</div><h3>Play Store Launch &amp; Billing</h3><p>Complete Google Play Console setup, signed AAB builds, in-app subscriptions, and AdMob setup.</p></div></div>
+        <div class="card"><div><div style="font-size:28px;margin-bottom:10px;">&#128640;</div><h3>Play Store Launch &amp; Billing</h3><p>Complete Google Play Console setup, signed AAB builds, in-app subscriptions, and AdMob integration.</p></div></div>
       </div>
     </section>
 
@@ -213,7 +222,7 @@
           </div>
           <div style="display:flex;gap:12px;flex-wrap:wrap;">
             <button type="submit" class="btn-primary" style="flex:1;justify-content:center;">&#128172; Send Inquiry on WhatsApp</button>
-            <a href="mailto:rahul.kumarsharma6966@://gmail.com" class="btn-secondary">&#9993; Send Email</a>
+            <a href="mailto:rahul.kumarsharma6966@gmail.com" class="btn-secondary">&#9993; Send Email</a>
           </div>
         </form>
       </div>
@@ -223,7 +232,7 @@
   <footer>
     <div class="container">
       <div style="font-weight:800;color:#F8FAFC;">Rahul Sharma &bull; NITVID Enterprises</div>
-      <div style="margin-top:4px;">WhatsApp: +91 9693059996 &bull; Email: rahul.kumarsharma6966@gmail.com</div>
+      <div style="margin-top:4px;">WhatsApp: +91 9693059996 &bull; Email: rahul.kumarsharma6966@gmail.com &bull; <a href="https://gumroad.com" target="_blank" style="color:#F59E0B;font-weight:700;">Source Code Store</a></div>
       <div style="margin-top:8px;font-size:12px;color:#64748B;">&copy; 2026 NITVID Enterprises. All rights reserved.</div>
     </div>
   </footer>
@@ -256,8 +265,8 @@
       const name = document.getElementById('clientName').value.trim();
       const type = document.getElementById('projectType').value;
       const details = document.getElementById('projectDetails').value.trim();
-      const msg = `Hi Rahul (NITVID Enterprises),%0A%0AMy Name: *${encodeURIComponent(name)}*%0AProject: *${encodeURIComponent(type)}*%0ADetails: ${encodeURIComponent(details)}`;
-            window.open("whatsapp://send?phone=919693059996&text=" + msg, "_blank");
+      const msg = `Hi Rahul (NITVID Enterprises),%0A%0A*My Name:* ${encodeURIComponent(name)}%0A*Project:* ${encodeURIComponent(type)}%0A*Details:* ${encodeURIComponent(details)}`;
+      window.open("https://wa.me" + msg, "_blank");
     }
   </script>
 </body>
